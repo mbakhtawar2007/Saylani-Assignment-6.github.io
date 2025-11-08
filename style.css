@@ -1,0 +1,40 @@
+body {
+    background-color: #f0f8ff;
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+h1 {
+    color: darkblue;
+    text-align: center;
+}
+
+h2 {
+    color: darkgreen;
+}
+
+p {
+    color: blue;
+}
+
+.hex-color {
+    color: #ff6600;
+}
+
+.rgb-color {
+    color: rgb(100, 150, 200);
+}
+
+.styled-box {
+    border: 3px solid #008080;
+    background-color: #e0ffff;
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+.explanation {
+    margin-top: 30px;
+    font-style: italic;
+    color: #333;
+}
